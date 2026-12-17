@@ -10,6 +10,10 @@ This project provides Airflow DAGs to orchestrate the IGH data pipeline:
 - **Transform**: Process data from Bronze to Silver and Gold layers
 - **Deployment**: Deploy validated data to production
 
+## How to update the data in production
+
+Documentation on how to run the full production data pipeline using [igh-airflow.akvo.org](https://igh-airflow.akvo.org/) can be found [here](https://github.com/akvo/igh-airflow/blob/main/docs/UPDATING_PRODUCTION_DATA.md).
+
 ## Quick Start
 
 ### Prerequisites
