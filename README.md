@@ -12,7 +12,7 @@ This project provides Airflow DAGs to orchestrate the IGH data pipeline:
 
 ## How to update the data in production
 
-Documentation on how to run the full production data pipeline using [igh-airflow.akvo.org](https://igh-airflow.akvo.org/) can be found [here](https://github.com/akvo/igh-airflow/blob/main/docs/UPDATING_PRODUCTION_DATA.md).
+Documentation on how to run the full production data pipeline using the IGH airflow instance can be found [here](https://github.com/akvo/igh-airflow/blob/main/docs/UPDATING_PRODUCTION_DATA.md).
 
 ## Quick Start
 
