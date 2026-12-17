@@ -14,6 +14,8 @@ This project provides Airflow DAGs to orchestrate the IGH data pipeline:
 
 Documentation on how to run the full production data pipeline using the IGH airflow instance can be found [here](https://github.com/akvo/igh-airflow/blob/main/docs/UPDATING_PRODUCTION_DATA.md).
 
+Note that to allow checking for errors or unexpected behaviour before deployment, the deployment DAG must be run manually. The sync and transform steps are run automatically in turn by triggering the sync DAG.
+
 ## Quick Start
 
 ### Prerequisites
